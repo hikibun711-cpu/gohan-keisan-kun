@@ -1,0 +1,19 @@
+{
+  "name": "ごはん計算くん",
+  "short_name": "ごはん計算",
+  "description": "こども食堂向けの炊き上がりご飯量と米の合数計算アプリ",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fffaf0",
+  "theme_color": "#c75b39",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
